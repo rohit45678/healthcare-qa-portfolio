@@ -26,6 +26,12 @@ jobs:
           rm -rf "$src/__MACOSX"
           find "$src" -name .DS_Store -delete
           cp -a "$src"/. .
+          for f in .github/workflows/*.yml .github/workflows/*.yaml; do
+            [ -e "$f" ] || continue
+            if [ "$f" != ".github/workflows/unzip.yml" ]; then
+              mv "$f" "$(basename "$f").txt"
+            fi
+          done
           rm -f healthcare-qa-portfolio.zip
           rm -f .github/workflows/unzip.yml
           rmdir .github/workflows .github 2>/dev/null || true
