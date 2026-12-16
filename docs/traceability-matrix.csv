@@ -1,0 +1,11 @@
+requirement_id,requirement,module,test
+REQ-1,Enrollment/termination/reinstatement,payer,test_eligibility_retroactive_and_termination
+REQ-2,Adjudication deductible/copay/coinsurance,payer,test_adjudication_math
+REQ-3,EDI 834/837/835/270/271/276/277/820/278 validation,edi,test_all_transactions_validate
+REQ-4,Duplicate/idempotency/DLQ replay,edi,test_invalid_duplicate_dlq_replay
+REQ-5,Claims-to-payment reconciliation,edi,test_reconciliation_discrepancy
+REQ-6,Sharding/flaky/quality gate,framework,test_framework
+REQ-7,RTM/metrics/defect ageing/Go-No-Go,governance,test_governance
+REQ-8,Synthetic TDM/masking/benchmark,test_data,test_test_data_and_security
+REQ-9,HIPAA minimum-necessary/redaction,security,test_test_data_and_security
+REQ-10,Integrated E2E scenario,integration,test_integration

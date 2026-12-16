@@ -1,0 +1,4 @@
+services:
+  healthcare-qa:
+    build: .
+    command: python3 run_all.py

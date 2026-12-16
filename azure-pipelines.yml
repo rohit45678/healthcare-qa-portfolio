@@ -1,0 +1,7 @@
+trigger: [main]
+pool: {vmImage: ubuntu-latest}
+steps:
+  - task: UsePythonVersion@0
+    inputs: {versionSpec: "3.12"}
+  - script: python3 -m unittest discover -s tests -v && python3 run_all.py
+    displayName: Unit tests + integrated scenario (quality gate)

@@ -1,0 +1,1 @@
+{"devDependencies":{"@playwright/test":"^1.49.0","typescript":"^5.7.0"},"name":"enterprise-playwright-qa-framework","private":true,"scripts":{"test":"playwright test","test:smoke":"playwright test --grep @smoke"}}
